@@ -49,6 +49,7 @@ This function should only modify configuration layer settings."
                             ("https://planet.emacslife.com/atom.xml" blog emacs)
                             ("https://jdhao.github.io/index.xml" blog emacs)
                             ("https://taonaw.com/feed.xml" blog emacs)
+                            ("https://www.teachmaths.org/index.xml" blog)
                             )
              elfeed-curl-program-name "C:/Windows/System32/curl.exe"
              )

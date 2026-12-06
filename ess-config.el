@@ -1,5 +1,5 @@
 ;; -*- lexical-binding: t; -*-
-;; Time-stamp: <2026-11-09 13:25:49 (lanes1)>
+;; Time-stamp: <2026-11-09 13:30:14 (lanes1)>
 ;; Extra config for ESS that's required as spacemacs has some weird defaults.
 
 (defun sprazza/eglot-start-if-available ()
@@ -102,6 +102,7 @@
 ;; Ensure that the language server is started
 (with-eval-after-load 'eglot
   (add-to-list 'eglot-server-programs
-               '(ess-r-mode . ("R" "--slave" "-e" "languageserver::run()"))
+               ;; '(ess-r-mode . ("R" "--slave" "-e" "languageserver::run()"))
+               '(ess-r-mode . ("air" "language-server"))
                )
   )
