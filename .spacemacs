@@ -71,6 +71,9 @@ This function should only modify configuration layer settings."
             latex-enable-folding t
             latex-build-command 'latexmk
             )
+     (llm-client :variables
+                 llm-client-enable-gptel t
+                 )
      lua
      markdown
      (org :variables
@@ -113,6 +116,10 @@ This function should only modify configuration layer settings."
                                       citar-embark
                                       citar-org-roam
                                       corfu
+
+                                      ;; Model Context Protocol
+                                      mcp
+
                                       org-super-agenda
                                       ;; polymodes
                                       polymode
@@ -696,6 +703,8 @@ you should place your code here."
   (load-file "~/github/emacs-config/utilities.el")
   ;; And corfu setup
   (load-file "~/github/emacs-config/corfu-config.el")
+  ;; And now the LLM setup
+  (load-file "~/github/emacs-config/llm-config.el")
   ;; Tell babel where R is (align with ESS as well...)
   (when (spacemacs/system-is-mswindows)
     ;; (setq org-babel-R-command "rig run --slave --no-save")
